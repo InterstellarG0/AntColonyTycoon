@@ -1,4 +1,10 @@
 # AntColonyTycoon
+
+<!-- iti-readme-front-door -->
+![Ant Colony Tycoon: Build a colony of ideas.](.github/iti-readme-banner.svg)
+
+**[Open the prototype file](antcolonytycoonv1.html) · [Explore ITI Publications](https://github.com/InterstellarG0/iti-publications/blob/main/START-HERE.md)**
+
 V1 
 Dear Friends, 
 
